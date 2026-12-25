@@ -1,0 +1,4 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/clockroot" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center" android:padding="6dp" android:background="@drawable/bg">
+<TextClock android:id="@+id/clocktime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:format12Hour="hh:mm" android:format24Hour="HH:mm" android:textSize="32sp" android:textStyle="bold" android:textColor="#FFFFFF"/>
+<TextView android:id="@+id/clockdate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textSize="16sp" android:textColor="#FFD06A" android:text="Âm lịch"/>
+</LinearLayout>
