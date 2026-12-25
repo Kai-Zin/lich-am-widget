@@ -1,0 +1,3 @@
+package vn.licham.widget;
+import android.app.Activity; import android.os.Bundle; import android.widget.*; import android.view.Gravity;
+public class MainActivity extends Activity { public void onCreate(Bundle b){super.onCreate(b); LinearLayout box=new LinearLayout(this); box.setOrientation(1); box.setGravity(Gravity.CENTER); box.setPadding(32,32,32,32); TextView t=new TextView(this); t.setTextSize(22); t.setText("Lịch Âm Việt\n\nĐể thêm widget 2×2: nhấn giữ màn hình chính → Widget → Lịch Âm Việt → chọn 2×2.\n\nLịch âm tính theo múi giờ Việt Nam (UTC+7). Có thể chạm widget để mở trang này."); box.addView(t); setContentView(box); }}
